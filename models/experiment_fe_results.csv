@@ -1,0 +1,11 @@
+,ROC-AUC,PR-AUC,Lift@10%
+LR  | baseline (no new features),0.622 ± 0.010,0.388,1.55
+LR  | + usage_ratios,0.627 ± 0.010,0.397,1.62
+LR  | + call_quality,0.622 ± 0.010,0.388,1.56
+LR  | + lifecycle,0.649 ± 0.008,0.410,1.65
+LR  | + all three,0.654 ± 0.008,0.419,1.71
+XGB | baseline (no new features),0.683 ± 0.008,0.465,1.93
+XGB | + usage_ratios,0.684 ± 0.009,0.465,1.93
+XGB | + call_quality,0.683 ± 0.008,0.464,1.93
+XGB | + lifecycle,0.684 ± 0.010,0.465,1.93
+XGB | + all three,0.683 ± 0.009,0.464,1.92

@@ -1,0 +1,16 @@
+{
+  "test_roc_auc": 0.6809,
+  "test_roc_auc_95ci": [
+    0.6699,
+    0.6923
+  ],
+  "test_pr_auc": 0.4617,
+  "test_lift_top10pct": 1.965,
+  "threshold": 0.43,
+  "share_contacted": 0.132,
+  "precision_at_threshold": 0.538,
+  "recall_at_threshold": 0.246,
+  "profit_per_1000_test": 1108.7,
+  "profit_per_1000_contact_all": -14066.6,
+  "base_churn_rate": 0.288
+}

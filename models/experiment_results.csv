@@ -1,0 +1,12 @@
+,ROC-AUC,PR-AUC,Lift@10%
+LR  | full pipeline,0.622 ± 0.010,0.388,1.55
+RF  | full pipeline,0.671 ± 0.009,0.442,1.83
+XGB | full pipeline,0.683 ± 0.010,0.463,1.90
+LR  | no cleaning,0.622 ± 0.011,0.387,1.54
+XGB | no cleaning,0.683 ± 0.009,0.462,1.91
+LR  | no missing flags,0.620 ± 0.010,0.383,1.53
+XGB | no missing flags,0.682 ± 0.008,0.460,1.89
+LR  | no class weights,0.622 ± 0.010,0.388,1.55
+XGB | no class weights,0.683 ± 0.009,0.463,1.93
+LR  | drop Retention cols,0.617 ± 0.010,0.382,1.50
+XGB | drop Retention cols,0.681 ± 0.009,0.461,1.90

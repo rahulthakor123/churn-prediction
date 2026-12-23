@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: churn-prediction-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "10000"
+
+  - type: web
+    name: churn-prediction-dashboard
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerCommand: sh -c "streamlit run app/dashboard.py --server.port ${PORT:-10000} --server.address 0.0.0.0 --server.headless true"
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PORT
+        value: "10000"

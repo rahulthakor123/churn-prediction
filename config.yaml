@@ -1,0 +1,24 @@
+data:
+  path: data/cell2celltrain.csv.zip
+  target: Churn
+  id_col: CustomerID
+  positive_label: "Yes"
+
+cleaning:
+  zero_means_missing: [AgeHH1, AgeHH2, IncomeGroup]   # 0 is impossible, so it means unknown
+  negative_to_nan: [CurrentEquipmentDays]             # a phone cannot be negative days old
+  unknown_to_nan: [HandsetPrice]                      # becomes numeric
+
+features:
+  drop_cols: []                                       # e.g., Retention columns for the leakage test
+  high_cardinality: [ServiceArea]                     # 747 values, so target-encoded
+  engineered: []                                      # groups to add: usage_ratios, call_quality, lifecycle
+
+train:
+  test_size: 0.2
+  random_state: 42
+
+business:
+  customer_value: 300        # revenue kept if a churner is saved (placeholder)
+  offer_cost: 40             # cost of one retention offer (placeholder)
+  offer_success_rate: 0.30   # share of contacted churners who stay (placeholder)
